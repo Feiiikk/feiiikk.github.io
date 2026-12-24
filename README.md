@@ -1,6 +1,6 @@
-# Gillian's personal systems
+# Fei — Research & Digital Design
 
-A small portfolio of tools for learning, training, and making progress visible.
+Independent tools for energy research and training, with interactive sample charts and design case studies.
 
 - [Visit the portfolio](https://feiiikk.github.io/)
 - [Open the BNEF Transition Tracker](https://feiiikk.github.io/ppgtracker/)
